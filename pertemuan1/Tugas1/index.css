@@ -1,0 +1,25 @@
+/* src/index.css - gaya global (disederhanakan dari template Vite) */
+:root {
+  color-scheme: light; /* paksa tema terang supaya warna di kode tetap terbaca */
+  font-family: Arial, sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f8fbff 0%, #eef4ff 55%, #f7f1ff 100%);
+  color: #213547;
+  line-height: 1.6;
+}
+
