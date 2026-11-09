@@ -33,6 +33,7 @@ const daftarProyek = [
     repoUrl: 'https://github.com/username/jadwal-kuliah',
   },
   {
+    
     id: 3,
     judul: 'Aplikasi Catatan Harian',
     deskripsi: 'Aplikasi sederhana untuk menulis dan melihat catatan harian di browser.',
